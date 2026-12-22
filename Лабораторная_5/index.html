@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР 5 — Практика JavaScript</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body><main><header><span>Веб-программирование</span><h1>Лабораторная работа № 5</h1><p>JavaScript: события и изменение DOM</p></header>
+<div class="layout">
+<section class="counter-panel"><h2>Счётчик кликов</h2><output id="count" aria-live="polite">0</output><p>Нажмите кнопку, чтобы увеличить значение.</p><button id="increment" type="button">+1 к счётчику</button></section>
+<section class="filter-panel"><h2>Фильтрация списка</h2><label for="query">Найти фрукт</label><input id="query" placeholder="Например, груша"><ul id="fruits"><li>Яблоко</li><li>Груша</li><li>Апельсин</li><li>Банан</li></ul><p id="none" hidden>Совпадений нет.</p></section>
+<section class="shop-panel"><h2>Динамическая карточка товара</h2><div id="showcase"></div></section>
+<section class="tasks-panel"><h2>Список задач</h2><form id="planner"><label for="new-task">Новая задача</label><div class="form-line"><input id="new-task" required placeholder="Подготовить отчёт"><button>Добавить</button></div></form><ul id="tasks"></ul><p id="empty">Список пока пуст.</p></section>
+</div></main></body></html>

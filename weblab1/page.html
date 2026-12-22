@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hello World!</h1>
+        <nav>
+            <a href="index.html">Главная</a> | 
+            <a class="active" href="page.html">Страница 2</a> | 
+            <a href="page2.html">Страница 3</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Пройдите тест</h2>
+        <form id="test">
+            <div class="test-div">
+                <div>
+                    <label for="name">Назовитесь</label>
+                    <input type="text" id="name" name="name" placeholder="Введите имя">
+                </div>
+            </div>
+            <div class="test-div">
+                <label>Как прошел ваш день?</label>
+                <div>
+                    <div>
+                        <label>
+                            <input type="radio" name="day">
+                            <p>Отлично</p>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                        <input type="radio" name="day">
+                        <p>Хорошо</p>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                        <input type="radio" name="day">
+                        <p>Плохо</p>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="test-div">
+                <label>Что вы любите?</label>
+                <div>
+                    <div>
+                        <label>
+                        <input type="checkbox">
+                        <p>Семечки</p>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                        <input type="checkbox">
+                        <p>Пироги</p>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                        <input type="checkbox">
+                        <p>Чай</p>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                        <input type="checkbox">
+                        <p>Кофе</p>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <input class="submit" type="submit">
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
